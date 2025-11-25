@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(#f7d8f5, #f4baf0);
+}
+
+header {
+    background: #f57ae5;
+    color: #000000;
+    padding: 1.5rem;
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.hero {
+    text-align: center;
+    padding: 2rem;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #985cb0;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding: 1.5rem;
+}
+
+.card {
+    background: #ffffffcc;
+    padding: 1.5rem;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.18);
+}
+
+.cards img {
+    width: 100%;
+    max-width: 150px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    transition: 0.25s;
+}
+
+.cards img:hover {
+    transform: scale(1.05);
+}
+
+.card h1 {
+    font-size: 1.3rem;
+    color: #85006d;
+    margin: 0.5rem 0;
+}
+
+.card p {
+    color: #5a4760;
+}
+
+footer {
+    background: #f393ea;
+    color: #000;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 1rem;
+    font-weight: bold;
+    box-shadow: 0 -4px 10px rgba(0,0,0,0.15);
+}
+
+@media (min-width: 600px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .hero {
+        font-size: 2rem;
+    }
+}
